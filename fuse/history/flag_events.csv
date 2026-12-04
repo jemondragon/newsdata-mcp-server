@@ -368,3 +368,8 @@ date,section,flag_name,value,threshold,note
 2026-12-03,SEC1,REPO_STRESS,SOFR-IORB max +13bp (5d),+5bp,11-27 +8; 11-30 +13 (month-end); 12-01 +12; 12-02 +9; 5d avg +9.4
 2026-12-03,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
 2026-12-03,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
+2026-12-04,SEC10,VIX_GT20,20.45,20,Yahoo ^VIX 12-04 intraday; 1w -14.11% vs 23.81 on 11-27
+2026-12-04,SEC1,REPO_STRESS,SOFR-IORB max +13bp (5d),+5bp,11-27 +8; 11-30 +13 (month-end); 12-01 +12; 12-02 +9; 12-03 +3; 5d avg +9.0
+2026-12-04,SEC13,DISTRESS_SPREADING,spread1000_amt +1.32pp vs 4 obs,+1.0pp,8.89% (11-27) vs 7.57% (10-30); LCD deck 2026-12-03
+2026-12-04,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
+2026-12-04,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
