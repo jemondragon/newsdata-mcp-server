@@ -373,3 +373,7 @@ date,section,flag_name,value,threshold,note
 2026-12-04,SEC13,DISTRESS_SPREADING,spread1000_amt +1.32pp vs 4 obs,+1.0pp,8.89% (11-27) vs 7.57% (10-30); LCD deck 2026-12-03
 2026-12-04,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
 2026-12-04,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
+2026-12-04,SEC11,CROWDED_LONG_ZB,98.1,>90th pct (52wk),"net noncomm +37,549 contracts as of 2026-12-01"
+2026-12-04,SEC11,CROWDED_SHORT_GC,1.9,<10th pct (52wk),"net noncomm +151,238 contracts as of 2026-12-01"
+2026-12-04,SEC11,CROWDED_SHORT_SI,1.9,<10th pct (52wk),"net noncomm +14,527 contracts as of 2026-12-01"
+2026-12-04,SEC11,CROWDED_SHORT_CL,1.9,<10th pct (52wk),"net noncomm +41,590 contracts as of 2026-12-01"
