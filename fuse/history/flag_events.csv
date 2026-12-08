@@ -382,3 +382,11 @@ date,section,flag_name,value,threshold,note
 2026-12-07,SEC13,DISTRESS_SPREADING,spread1000_amt +1.32pp vs 4 obs,+1.0pp,8.89% (11-27) vs 7.57% (10-30); LCD deck 2026-12-03
 2026-12-07,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
 2026-12-07,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
+2026-12-08,SEC10,VIX_GT20,23.26,20,FRED fallback VIXCLS 12-07 (1bd lag; Yahoo 429); 1w +6.45% vs 21.85 on 11-30
+2026-12-08,SEC1,REPO_STRESS,SOFR-IORB max +12bp (5d),+5bp,12-01 +12; 12-02 +9; 12-03 +3; 12-04 +1; 12-07 +1; 5d avg +5.2
+2026-12-08,SEC8,CARRY_UNWIND,AUDJPY 1w -2.12%,-2%,"run on FRED-derived data DEXUSAL*DEXJPUS 105.459 (11-23, 11bd lag) vs 107.748 (11-16); USDJPY -0.23% w/w (below 1.0% repatriation floor); Yahoo 429"
+2026-12-08,SEC12,CROWDED_CRYPTO_LEVERAGE,lev ratio 0.2687 at 98.6 pctile,>90th pct (365d),CryptoQuant 12-07; funding 7d avg 22.6 pctile (not fired)
+2026-12-08,SEC12,CRYPTO_DELEVERAGING,BTC OI -17.49% w/w,-10%,OI $16.63bn 12-07 vs 11-30; BTC price -20.38% w/w
+2026-12-08,SEC13,DISTRESS_SPREADING,spread1000_amt +1.32pp vs 4 obs,+1.0pp,8.89% (11-27) vs 7.57% (10-30); LCD deck 2026-12-03
+2026-12-08,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
+2026-12-08,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
