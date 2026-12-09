@@ -390,3 +390,10 @@ date,section,flag_name,value,threshold,note
 2026-12-08,SEC13,DISTRESS_SPREADING,spread1000_amt +1.32pp vs 4 obs,+1.0pp,8.89% (11-27) vs 7.57% (10-30); LCD deck 2026-12-03
 2026-12-08,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
 2026-12-08,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
+2026-12-09,SEC10,VIX_GT20,21.24,20,Yahoo ^VIX 12-09 intraday; 1w +15.56% vs 18.38 on 12-02
+2026-12-09,SEC1,REPO_STRESS,SOFR-IORB max +9bp (5d),+5bp,12-02 +9; 12-03 +3; 12-04 +1; 12-07 +1; 12-08 +1; 5d avg +3.0
+2026-12-09,SEC12,CROWDED_CRYPTO_LEVERAGE,lev ratio 0.2590 at 95.6 pctile,>90th pct (365d),CryptoQuant 12-08; funding 7d avg 21.2 pctile (not fired)
+2026-12-09,SEC12,CRYPTO_DELEVERAGING,BTC OI -19.63% w/w,-10%,OI $15.97bn 12-08 vs 12-01; BTC price -20.70% w/w
+2026-12-09,SEC13,DISTRESS_SPREADING,spread1000_amt +1.32pp vs 4 obs,+1.0pp,8.89% (11-27) vs 7.57% (10-30); LCD deck 2026-12-03
+2026-12-09,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
+2026-12-09,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
