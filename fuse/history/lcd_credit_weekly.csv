@@ -2000,3 +2000,19 @@ deck_date,obs_date,metric,value,unit,source
 2026-12-03,2026-10-31,cov_ebitda_capex_int,2.87,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
 2026-12-03,2026-11-30,cov_ebitda_capex_int,2.76,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
 2026-12-03,2026-12-03,cov_ebitda_capex_int,2.76,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-10,2026-12-10,newissue_ytm_bb,6.7136,pct,LCD LoanStats Weekly
+2026-12-10,2026-12-10,newissue_ytm_b,8.2073,pct,LCD LoanStats Weekly
+2026-12-10,2026-12-10,upfront_fee_b,87.913,bp,LCD LoanStats Weekly
+2026-12-10,2026-12-04,spread1000_amt,7.57,pct,LCD LoanStats Weekly
+2026-12-10,2026-12-04,spread1000_count,9.67,pct,LCD LoanStats Weekly
+2026-12-10,2026-12-10,flien_debt_ebitda,3.86,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-10,2026-12-10,total_debt_ebitda,4.34,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-10,2026-12-10,cov_ebitda_int,3.78,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-10,2026-12-10,cov_ebitda_capex_int,2.84,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-17,2026-12-17,newissue_ytm_bb,6.7097,pct,LCD LoanStats Weekly
+2026-12-17,2026-12-17,newissue_ytm_b,8.3792,pct,LCD LoanStats Weekly
+2026-12-17,2026-12-17,upfront_fee_b,82.0789,bp,LCD LoanStats Weekly
+2026-12-17,2026-12-17,flien_debt_ebitda,3.87,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-17,2026-12-17,total_debt_ebitda,4.33,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-17,2026-12-17,cov_ebitda_int,3.67,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
+2026-12-17,2026-12-17,cov_ebitda_capex_int,2.74,x,"LCD LoanStats Weekly (large corporate, rolling 3M)"
