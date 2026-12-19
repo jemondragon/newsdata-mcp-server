@@ -439,3 +439,7 @@ date,section,flag_name,value,threshold,note
 2026-12-17,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
 2026-12-18,SEC7,WEAK_AUCTION_5Y,indirect -10.7pts vs T6,5pts,2026-09-23 ind 47.0 vs 57.7; BTC -0.12
 2026-12-18,SEC7,WEAK_AUCTION_20Y,indirect -10.4pts vs T6,5pts,2026-09-15 ind 52.1 vs 62.5; BTC -0.08
+2026-12-18,SEC11,CROWDED_LONG_ZN,90.4,>90 / <10 pctile,"net -673,617 as-of 2026-12-16"
+2026-12-18,SEC11,CROWDED_SHORT_SI,3.8,>90 / <10 pctile,"net +13,527 as-of 2026-12-16"
+2026-12-18,SEC11,CROWDED_SHORT_CL,1.9,>90 / <10 pctile,"net +28,824 as-of 2026-12-16"
+2026-12-18,SEC11,CROWDED_LONG_DX,92.3,>90 / <10 pctile,"net +17,617 as-of 2026-12-16"
